@@ -1,0 +1,9 @@
+{
+  "appId": "com.speakalive.practice",
+  "appName": "Speak Alive",
+  "webDir": "www",
+  "ios": { "contentInset": "never", "backgroundColor": "#ff5a3c" },
+  "plugins": {
+    "LocalNotifications": { "iconColor": "#ff5a3c" }
+  }
+}
